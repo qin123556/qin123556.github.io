@@ -1,0 +1,19 @@
+{
+  "source": "C:\\Users\\pengfei.he\\Downloads\\D盘下载文件\\微信视频2026-12-09_154716_053.mp4",
+  "sourceBytes": 5717489,
+  "sourceSHA256": "2e9f1d8869b9c3beb7624fb5e7ec4381a20d3be1a47a4228fc4f20ef1fd9dbda",
+  "video": "/media/personal-racing-film.mp4",
+  "width": 480,
+  "height": 200,
+  "duration": 57.71,
+  "frameRate": 24,
+  "audio": "AAC stereo 44100 Hz",
+  "processing": "Complete original MP4 copied unchanged. No trim, upscale, crop, fade, or audio change.",
+  "poster": "/images/personal-intro/racing.png",
+  "posterSource": "User-provided racing artwork. Original video begins with a black frame.",
+  "secondFilm": {
+    "video": null,
+    "poster": "/images/personal-intro/rooftop.png",
+    "status": "Awaiting source; poster-only preview with same card and flip-expand interaction."
+  }
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "gold",
+    "source": "D:/work/黄子沁/月度总结/黄子沁-2月/视频/杰士邦黄金持久四合一视频-带字体.mp4",
+    "asset": "jissbon-golden-love.mp4",
+    "width": 1580,
+    "height": 2600,
+    "sourceBytes": 96407940,
+    "sourceSha256": "1c27f7f4ff2b1afff90c331df1afa207126c731ace53bb314a3d7e8949240cf9",
+    "webBytes": 15906319,
+    "webSha256": "e0d8e9fba161b7694d2b8c999c633f94643d03bc1fd5e5412b10db23a18e4871",
+    "video": "/media/jissbon-golden-love.mp4",
+    "poster": "/images/jissbon-gold-first-frame.webp",
+    "duration": 25.92,
+    "posterTime": 0,
+    "processing": "Complete source; H.264 CRF 20, max height 1440px, original frame rate, audio stream copied, faststart. No trimming or cropping.",
+    "posterSelection": "First decoded frame of the user-provided source, without seeking."
+  },
+  {
+    "id": "zero",
+    "source": "D:/work/黄子沁/月度总结/黄子沁-5月/视频/杰士邦零感情趣四合一-主图视频.mp4",
+    "asset": "jissbon-zero-sensation.mp4",
+    "width": 1560,
+    "height": 2772,
+    "sourceBytes": 121978318,
+    "sourceSha256": "cd944e5badfb6dfa2add6fee73cd88eeee9978cd696f3e16f4f5093651bffb4e",
+    "webBytes": 19267105,
+    "webSha256": "45726cd0dc0efc56ace81fa9cd12629822f0fb4e00c7a09aa47c5b29fc5ea6f3",
+    "video": "/media/jissbon-zero-sensation.mp4",
+    "poster": "/images/jissbon-zero-first-frame.webp",
+    "duration": 31.17,
+    "posterTime": 0,
+    "processing": "Complete source; H.264 CRF 20, max height 1440px, original frame rate, audio stream copied, faststart. No trimming or cropping.",
+    "posterSelection": "First decoded frame of the user-provided source, without seeking."
+  }
+]

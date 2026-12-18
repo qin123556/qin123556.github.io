@@ -1,0 +1,19 @@
+{
+  "source": "E:\\APP\\xwechat_files\\wxid_dv209636q8g622_9902\\temp\\RWTemp\\2026-12\\9e20f478899dc29eb19741386f9343c8\\1e9c8fa668da25bc18d48a3631291637.jpg",
+  "sourceSHA256": "e680f7346930a0f032a122b1fe83af56ccf7d28263a28bea98bffd417fb916c3",
+  "sourceSize": [
+    1280,
+    2781
+  ],
+  "crop": [
+    537,
+    1675,
+    742,
+    1880
+  ],
+  "size": [
+    205,
+    205
+  ],
+  "method": "Crop the lower undimmed logo. Remove only edge-connected outer white and matte the rounded corners. Original red-and-white symbol retained; no redraw."
+}

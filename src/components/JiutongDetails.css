@@ -1,0 +1,33 @@
+.jiutong-brand-heading { min-height: clamp(160px, 18svh, 220px); display: grid; place-items: center; margin-bottom: 36px; }
+.jiutong-brand-title { display: inline-flex; align-items: center; justify-content: center; gap: clamp(12px, 1.4vw, 20px); margin: 0; font-size: clamp(32px, 3.6vw, 48px); font-weight: 400; letter-spacing: -.035em; line-height: 1.25; text-align: center; }
+.jiutong-brand-logo { display: block; width: clamp(44px, 4.8vw, 60px); height: auto; aspect-ratio: 1; object-fit: contain; flex: 0 0 auto; }
+.jiutong-design-title { margin-bottom: var(--work-title-gap); }
+.jiutong-design .jiutong-showcase { padding-top: 0; }
+.jiutong-details { margin-top: clamp(24px, 3vw, 44px); padding: 0; border: 0; }
+.jiutong-reader-control.specular-button { width: 44px; height: 44px; min-width: 44px; padding: 0; border: 1px solid #ffffff25; }
+.jiutong-details-stage { height: clamp(640px, 76svh, 860px); position: relative; margin-inline: calc(var(--gutter) * -.3); background: rgb(var(--work-surface, 16 19 21)); }
+.jiutong-photo-wall .drift-wall__overlay { opacity: .12; }
+.jiutong-photo-wall .drift-wall__tile:is(.is-active, :focus-visible) .drift-wall__overlay { opacity: 0; }
+.jiutong-gallery-viewer { display: none; }
+.jiutong-edge-fade { position: absolute; left: -1px; right: -1px; height: 20%; z-index: 6; pointer-events: none; background: linear-gradient(to bottom, rgb(var(--work-surface, 16 19 21)) 0%, rgb(var(--work-surface, 16 19 21) / .97) 12%, rgb(var(--work-surface, 16 19 21) / .82) 32%, rgb(var(--work-surface, 16 19 21) / .48) 57%, rgb(var(--work-surface, 16 19 21) / .15) 80%, rgb(var(--work-surface, 16 19 21) / 0) 100%); }
+.jiutong-edge-fade--top { top: -1px; }
+.jiutong-edge-fade--bottom { bottom: -1px; transform: rotate(180deg); }
+.jiutong-detail-reader { width: min(1700px, calc(100vw - 64px)); max-width: none; height: fit-content; max-height: 92svh; padding: 0 24px 40px; border: 1px solid #ffffff26; border-radius: 14px; background: #0b0d10; color: #fff; overflow: auto; overscroll-behavior: contain; }
+.jiutong-detail-reader::backdrop { background: #030508e8; backdrop-filter: blur(16px); }
+.jiutong-reader-toolbar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; padding: 14px 0; pointer-events: none; }
+.jiutong-reader-toolbar > div { display: flex; gap: 12px; }
+.jiutong-reader-control { pointer-events: auto; }
+.jiutong-reader-control.specular-button { color: #fff; background: #0b0d10bd; border-color: #ffffff45; }
+.jiutong-reader-control.specular-button:hover { background: #1c2026db; }
+.jiutong-reader-segments { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.5vw, 24px); align-items: start; margin-top: -72px; }
+.jiutong-reader-segment { position: relative; overflow: hidden; border-radius: 8px; background: #15171a; }
+.jiutong-reader-image { position: absolute; left: 0; display: block; width: 100%; height: 300%; max-width: none; margin: 0; }
+@media (max-width: 650px) {
+  .jiutong-details { margin-top: 24px; }
+  .jiutong-brand-heading { min-height: 144px; margin-bottom: 24px; }
+  .jiutong-details-stage { height: 600px; margin-inline: -16px; }
+  .jiutong-detail-reader { width: calc(100vw - 16px); max-height: 96svh; padding: 0 8px 24px; border-radius: 10px; }
+  .jiutong-reader-toolbar { padding: 10px 6px; }
+  .jiutong-reader-segments { gap: 8px; margin-top: -64px; }
+  .jiutong-reader-segment { border-radius: 5px; }
+}

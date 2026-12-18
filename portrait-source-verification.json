@@ -1,0 +1,10 @@
+{
+  "sourcePhoto": "public/images/about-portrait-original.jpg",
+  "sourceSHA256": "534b20e234e9e8f19430db1c94eed3fa6ad183a9caefa6efea972c1d95eb8a5e",
+  "sourceByteIdentical": true,
+  "backgroundMatte": "public/images/about-portrait-matte-v2.png",
+  "portraitRGB": "original photograph, no generated RGB used",
+  "geometry": "uniform CSS object-fit cover only, no facial or body warping",
+  "tonalAdjustments": "CSS grayscale(1), brightness(.83), contrast(1.04), directional shadow overlay",
+  "edgeFade": "vertical and horizontal CSS alpha gradients"
+}

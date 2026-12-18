@@ -1,0 +1,17 @@
+SUPERSEDED: this earlier generated portrait is no longer used. See PORTRAIT-CORRECTION.txt.
+
+Portrait edit record
+Mode: built-in image_gen tool
+Edit target: user-provided 1b6251a243c14324a501b59724b04b96.jpg
+Lighting reference: codex-clipboard-47866be1-c859-47b3-8be0-71cc30cbfd25.png
+Full PNG deliverable: ../portrait-bw.png
+Website asset: public/images/about-portrait-v1.webp
+Original user photo and reference were not modified.
+
+Final prompt:
+Use case: lighting-weather / identity-preserve.
+Asset type: a black-and-white portrait photo for the right-hand column of a dark personal portfolio website.
+Input image 1 is the edit target: the user's own photograph. Input image 2 is ONLY a lighting and mood reference (a screenshot containing another person's monochrome portrait and website UI). Do not use the reference person's identity or the reference UI.
+Edit image 1 into a polished, realistic, low-key monochrome studio portrait. Preserve this exact person's recognizable face, eyes, facial proportions, hairstyle, youthful appearance, expression, head angle, and the existing pose with both hands beside his head. Keep the daisy-shaped sunglasses perched on his head and keep his white polo shirt; do not substitute clothing, change his pose, remove accessories, beautify his face into a different person, or copy the reference person's face.
+Match the reference portrait's directional lighting: a soft but sculpted key light from the upper-left/front-left illuminates the forehead, nose bridge, and cheek; the opposite side falls into deep natural shadow with subtle fill so the eyes and facial structure remain readable. Replace the original flat flash exposure with convincing dimensional studio lighting. Preserve natural skin texture and detail in the dark hair. Render true neutral black and white, no color tint. Smooth near-black seamless background, subtle edge separation, restrained contrast, professional photographic finish.
+Portrait-oriented 4:5 composition, head and upper torso, keeping both hands and the flower glasses visible, allowing the outer forearms to crop naturally. Keep the crown and the top of the flower glasses within the frame. Blend the lower torso gently into a dark background so it sits naturally beside charcoal website cards. Do not add text, logos, watermarks, borders, UI, extra objects, or extra people.

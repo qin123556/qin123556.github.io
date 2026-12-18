@@ -1,0 +1,28 @@
+.ai-applications { position: relative; isolation: isolate; padding: clamp(44px, 5.5vw, 80px) 0 clamp(60px, 6vw, 96px); }
+.ai-applications::before { content: ''; position: absolute; z-index: -1; top: -100px; bottom: -120px; left: calc(50% - 50vw); width: 100vw; pointer-events: none; background: radial-gradient(ellipse at 65% 48%, #392d5b25, transparent 60%), linear-gradient(180deg, transparent, #0a0b10 130px, #0a0b10 calc(100% - 130px), transparent); }
+.ai-applications-heading { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+.ai-applications-toolbar { display: flex; align-items: center; gap: 24px; }
+.ai-applications-counter { display: flex; align-items: center; gap: 12px; font-size: 13px; font-variant-numeric: tabular-nums; color: #b7b8c3; }
+.ai-applications-counter i { width: 30px; height: 1px; background: #ffffff35; }
+.ai-autoplay-control { width: 44px; height: 44px; display: grid; place-items: center; color: #d3d3dc; border-radius: 50%; border: 1px solid #ffffff25; background: #ffffff06; transition: background 200ms, border-color 200ms; }
+.ai-autoplay-control:hover { background: #ffffff12; border-color: #ffffff60; }
+.ai-autoplay-control:focus-visible { outline-color: #fff; }
+.ai-applications-stage { height: clamp(540px, 44vw, 680px); margin-top: 24px; overflow: clip; }
+.ai-applications .depth-carousel__stage { left: -9%; right: 9%; }
+.ai-applications .depth-carousel__img { object-fit: contain; }
+.ai-applications .depth-carousel__arrow { width: 44px; height: 44px; }
+.ai-applications .depth-carousel__card:focus-visible { outline: 2px solid #ffffffb3; outline-offset: 5px; }
+.ai-image-viewer { height: 0; }
+@media (max-width: 650px) {
+  .ai-applications { padding: 44px 0 36px; }
+  .ai-applications-heading { gap: 16px; }
+  .ai-applications-toolbar { gap: 12px; }
+  .ai-applications-counter { gap: 8px; font-size: 12px; }
+  .ai-applications-counter i { width: 16px; }
+  .ai-applications-stage { height: 370px; margin-top: 16px; }
+  .ai-applications .depth-carousel__stage { left: -5%; right: 5%; }
+  .ai-applications .depth-carousel__arrow { top: auto; bottom: 8px; transform: none; }
+  .ai-applications .depth-carousel__arrow--prev { left: calc(50% - 53px); }
+  .ai-applications .depth-carousel__arrow--next { right: calc(50% - 53px); }
+  .ai-applications .depth-carousel__arrow:active { transform: scale(.94); }
+}

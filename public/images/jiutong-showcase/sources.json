@@ -1,0 +1,479 @@
+{
+  "source": "E:\\APP\\xwechat_files\\wxid_dv209636q8g622_9902\\msg\\file\\2026-12\\未标题-1(1).psb",
+  "extraction": "Embedded original product renders associated with the detail-page artboards; web copies resized and encoded only. Original PSB unchanged.",
+  "images": [
+    {
+      "image": "/images/jiutong-showcase/board-13-image-08.webp",
+      "artboard": "画板 15",
+      "path": "/13/8",
+      "embeddedFilename": "3.jpg",
+      "embeddedSHA256": "b7a72cb0c649df425a9b773ab30222ead337a047779f02c13fb89081d719edab",
+      "nativeSize": [
+        1500,
+        2000
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-13-image-10.webp",
+      "artboard": "画板 15",
+      "path": "/13/10",
+      "embeddedFilename": "2-2 (0-00-00-00).png",
+      "embeddedSHA256": "ab3f65328ad9d5330e3fb4ecd4ab603b8d3fcbd728e11ce75b1c279d63465a10",
+      "nativeSize": [
+        1500,
+        2000
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-13-image-12.webp",
+      "artboard": "画板 15",
+      "path": "/13/12",
+      "embeddedFilename": "4.jpg",
+      "embeddedSHA256": "ec82d572ea02a5aa3d366df7ccbb20773985529e14251b3ac78fae4e32709747",
+      "nativeSize": [
+        1500,
+        2000
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-14-image-08.webp",
+      "artboard": "画板 15 拷贝",
+      "path": "/14/8",
+      "embeddedFilename": "2.jpg",
+      "embeddedSHA256": "d2b331b82ce2c9b84b1e111993b1e44805bb05209d730dfe15d823adc9d6b084",
+      "nativeSize": [
+        2000,
+        2666
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-14-image-10.webp",
+      "artboard": "画板 15 拷贝",
+      "path": "/14/10",
+      "embeddedFilename": "3.jpg",
+      "embeddedSHA256": "48879931174be96d6c60d0f7b37183e3bd7c2ea81c53bc049c88f54c77350898",
+      "nativeSize": [
+        2000,
+        2666
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-14-image-12.webp",
+      "artboard": "画板 15 拷贝",
+      "path": "/14/12",
+      "embeddedFilename": "5.jpg",
+      "embeddedSHA256": "a7a387105c27dd62e8b1242718862095f42275acae3a8b06c972c1f4b95f769a",
+      "nativeSize": [
+        2000,
+        2666
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-15-image-08.webp",
+      "artboard": "画板 15 拷贝 2",
+      "path": "/15/8",
+      "embeddedFilename": "4.jpg",
+      "embeddedSHA256": "7adb0817c17a99772646bc3bbd367a417180fed0c16e5614d4b8270bb4f18240",
+      "nativeSize": [
+        1500,
+        2000
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-15-image-10.webp",
+      "artboard": "画板 15 拷贝 2",
+      "path": "/15/10",
+      "embeddedFilename": "1_0028.jpg",
+      "embeddedSHA256": "3148293ba3faf0d3e0b9d7d411bc373dc892d66dba951b41f6d108de375071ec",
+      "nativeSize": [
+        1500,
+        2000
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-15-image-12.webp",
+      "artboard": "画板 15 拷贝 2",
+      "path": "/15/12",
+      "embeddedFilename": "111 (1).jpg",
+      "embeddedSHA256": "15385a72c12326df82a0e7d27d3600d92d72409a02a667550e3f9831fbb3bd57",
+      "nativeSize": [
+        1500,
+        2000
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-16-image-02.webp",
+      "artboard": "画板 15 拷贝 3",
+      "path": "/16/2",
+      "embeddedFilename": "1.jpg",
+      "embeddedSHA256": "b7a975c2fc8f9773c684aa676f67a2bbcf9b4dd8134b74f214656931b5d7f3ac",
+      "nativeSize": [
+        1500,
+        2000
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-16-image-04.webp",
+      "artboard": "画板 15 拷贝 3",
+      "path": "/16/4",
+      "embeddedFilename": "2.jpg",
+      "embeddedSHA256": "0a694cc502e7efcc311a7eb8004a1653fee02c24e5fe01d29937a7c9d04e898e",
+      "nativeSize": [
+        1500,
+        2000
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-16-image-06.webp",
+      "artboard": "画板 15 拷贝 3",
+      "path": "/16/6",
+      "embeddedFilename": "3.jpg",
+      "embeddedSHA256": "29ac8be9257874c5072cf524a314b2126c174bae1721e4f23d110b4a0822641c",
+      "nativeSize": [
+        2000,
+        2000
+      ],
+      "webSize": [
+        1500,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-16-image-08.webp",
+      "artboard": "画板 15 拷贝 3",
+      "path": "/16/8",
+      "embeddedFilename": "11.jpg",
+      "embeddedSHA256": "0b53629eedf2027746c03a75c7d602e99e97172d6aa5d120527379c5119e22d6",
+      "nativeSize": [
+        2000,
+        2000
+      ],
+      "webSize": [
+        1500,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-16-image-10.webp",
+      "artboard": "画板 15 拷贝 3",
+      "path": "/16/10",
+      "embeddedFilename": "hq.jpg",
+      "embeddedSHA256": "075aea990555fc5334556b9eec34dc197ef17fe1fe69291e07afa47424dd2172",
+      "nativeSize": [
+        1500,
+        2000
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-16-image-12.webp",
+      "artboard": "画板 15 拷贝 3",
+      "path": "/16/12",
+      "embeddedFilename": "1.jpg",
+      "embeddedSHA256": "bda77dcaccea92e7a8f921bbe33f44c3e60bc4e557b05ccb8852c9ac5acded80",
+      "nativeSize": [
+        1500,
+        2000
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-16-image-14.webp",
+      "artboard": "画板 15 拷贝 3",
+      "path": "/16/14",
+      "embeddedFilename": "2.jpg",
+      "embeddedSHA256": "4e619b31fd86b213a80bdba94eef18439b27f0c9e6ad8eb08ed8775ef9cd634d",
+      "nativeSize": [
+        2000,
+        2666
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-16-image-16.webp",
+      "artboard": "画板 15 拷贝 3",
+      "path": "/16/16",
+      "embeddedFilename": "4.jpg",
+      "embeddedSHA256": "3174f553baef057b981ca843d6f5d8818759599227eb5d50edfca9b58b9c6cc3",
+      "nativeSize": [
+        2000,
+        2666
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-16-image-18.webp",
+      "artboard": "画板 15 拷贝 3",
+      "path": "/16/18",
+      "embeddedFilename": "5-2.jpg",
+      "embeddedSHA256": "d81a4398941a60ca6ce6d1ba73e4bb63a12605b7f221b748734d94fb2264ea82",
+      "nativeSize": [
+        1500,
+        1500
+      ],
+      "webSize": [
+        1500,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-16-image-20.webp",
+      "artboard": "画板 15 拷贝 3",
+      "path": "/16/20",
+      "embeddedFilename": "2.jpg",
+      "embeddedSHA256": "05d5fdda8025eb048d8da664ab46153be7224daf90a905a6f49e852b14ee22ea",
+      "nativeSize": [
+        1500,
+        2000
+      ],
+      "webSize": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/board-16-image-22.webp",
+      "artboard": "画板 15 拷贝 3",
+      "path": "/16/22",
+      "embeddedFilename": "后期.jpg",
+      "embeddedSHA256": "4421ceba26d93c8c625860644a88a1eb567295e9e2edcecaaffc874f8b00369f",
+      "nativeSize": [
+        2000,
+        2000
+      ],
+      "webSize": [
+        1500,
+        1500
+      ]
+    }
+  ],
+  "detailPageSceneExtractions": [
+    {
+      "image": "/images/jiutong-showcase/detail-01-scene-01.webp",
+      "detailId": "jiutong-detail-01",
+      "embeddedSHA256": "74b41232b4c57a603e5fe34b338abd0ef68600c964fcf08d40d41625d0397e33",
+      "crop": [
+        0,
+        1300,
+        2000,
+        2900
+      ],
+      "nativeSize": [
+        2000,
+        1600
+      ],
+      "webSize": [
+        1400,
+        1120
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/detail-04-scene-01.webp",
+      "detailId": "jiutong-detail-04",
+      "embeddedSHA256": "a2b9253019a1cd5f34a2e6da8e4adeda8f02832ed69dc7995a4795528fafb246",
+      "crop": [
+        0,
+        8000,
+        2000,
+        10000
+      ],
+      "nativeSize": [
+        2000,
+        2000
+      ],
+      "webSize": [
+        1400,
+        1400
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/detail-04-scene-02.webp",
+      "detailId": "jiutong-detail-04",
+      "embeddedSHA256": "a2b9253019a1cd5f34a2e6da8e4adeda8f02832ed69dc7995a4795528fafb246",
+      "crop": [
+        0,
+        13900,
+        2000,
+        15900
+      ],
+      "nativeSize": [
+        2000,
+        2000
+      ],
+      "webSize": [
+        1400,
+        1400
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/detail-05-scene-01.webp",
+      "detailId": "jiutong-detail-05",
+      "embeddedSHA256": "a424eaae752aed25a67198cad9b276f96e3e475c63682a260263adbde3f125ec",
+      "crop": [
+        0,
+        7200,
+        2000,
+        9200
+      ],
+      "nativeSize": [
+        2000,
+        2000
+      ],
+      "webSize": [
+        1400,
+        1400
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/detail-05-scene-02.webp",
+      "detailId": "jiutong-detail-05",
+      "embeddedSHA256": "a424eaae752aed25a67198cad9b276f96e3e475c63682a260263adbde3f125ec",
+      "crop": [
+        0,
+        10500,
+        2000,
+        12350
+      ],
+      "nativeSize": [
+        2000,
+        1850
+      ],
+      "webSize": [
+        1400,
+        1295
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/detail-07-scene-01.webp",
+      "detailId": "jiutong-detail-07",
+      "embeddedSHA256": "357d91dd5fcca515fa0d0c5cdee037d5498a5d39c6ea97bb323b85915d5a15c4",
+      "crop": [
+        0,
+        800,
+        2000,
+        2800
+      ],
+      "nativeSize": [
+        2000,
+        2000
+      ],
+      "webSize": [
+        1400,
+        1400
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/detail-07-scene-02.webp",
+      "detailId": "jiutong-detail-07",
+      "embeddedSHA256": "357d91dd5fcca515fa0d0c5cdee037d5498a5d39c6ea97bb323b85915d5a15c4",
+      "crop": [
+        0,
+        6900,
+        2000,
+        8900
+      ],
+      "nativeSize": [
+        2000,
+        2000
+      ],
+      "webSize": [
+        1400,
+        1400
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/detail-07-scene-03.webp",
+      "detailId": "jiutong-detail-07",
+      "embeddedSHA256": "357d91dd5fcca515fa0d0c5cdee037d5498a5d39c6ea97bb323b85915d5a15c4",
+      "crop": [
+        0,
+        10000,
+        2000,
+        12000
+      ],
+      "nativeSize": [
+        2000,
+        2000
+      ],
+      "webSize": [
+        1400,
+        1400
+      ]
+    },
+    {
+      "image": "/images/jiutong-showcase/detail-07-scene-04.webp",
+      "detailId": "jiutong-detail-07",
+      "embeddedSHA256": "357d91dd5fcca515fa0d0c5cdee037d5498a5d39c6ea97bb323b85915d5a15c4",
+      "crop": [
+        0,
+        13400,
+        2000,
+        15400
+      ],
+      "nativeSize": [
+        2000,
+        2000
+      ],
+      "webSize": [
+        1400,
+        1400
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+.jiutong-showcase { display: grid; grid-template-columns: minmax(310px, .85fr) minmax(0, 1.25fr); gap: clamp(36px, 6vw, 100px); align-items: center; padding-block: 32px 12px; }
+.jiutong-phone-area { display: grid; grid-template-columns: 44px minmax(0, 278px) 44px; gap: 15px; align-items: center; justify-content: center; }
+.jiutong-showcase-arrow.specular-button { width: 44px; height: 44px; min-width: 44px; padding: 0; border: 1px solid #ffffff26; color: #e4e4e4; }
+.jiutong-showcase-arrow:disabled { cursor: default; opacity: .5; }
+.jiutong-phone { position: relative; width: 100%; aspect-ratio: 9 / 19.2; padding: 7px; border: 1px solid #aea99e; border-radius: 39px; background: linear-gradient(125deg, #75736b, #242421 12%, #070809 32%, #75736b 68%, #242421 90%); box-shadow: 0 0 0 2px #08090a, inset 0 0 0 2px #151616, 0 18px 42px #0005; }
+.jiutong-phone::before, .jiutong-phone::after { content: ''; position: absolute; width: 3px; border-radius: 2px; background: #7a7a72; }
+.jiutong-phone::before { left: -3px; top: 18%; height: 8%; }
+.jiutong-phone::after { right: -3px; top: 24%; height: 12%; }
+.jiutong-phone-screen { position: relative; display: block; width: 100%; height: 100%; border: 0; border-radius: 31px; overflow: hidden; padding: 0; background: #ece8e1; cursor: zoom-in; isolation: isolate; }
+.jiutong-phone-screen:focus-visible { outline: 2px solid #fff; outline-offset: 5px; }
+.jiutong-phone-page { position: absolute; inset: 0; pointer-events: none; }
+.jiutong-phone-page img { display: block; width: 100%; height: auto; max-width: none; will-change: transform; }
+.jiutong-phone-page.is-current { z-index: 2; animation: jiutong-phone-in 650ms ease both; }
+.jiutong-phone-page.is-previous { z-index: 1; animation: jiutong-phone-out 650ms ease both; }
+.jiutong-phone-notch { position: absolute; top: 7px; left: 50%; transform: translateX(-50%); width: 36%; height: 18px; background: #08090a; border-radius: 0 0 12px 12px; pointer-events: none; z-index: 4; display: flex; justify-content: center; align-items: center; gap: 8px; }
+.jiutong-phone-notch i { width: 31%; height: 3px; border-radius: 2px; background: #26292b; }
+.jiutong-phone-notch b { width: 5px; height: 5px; border-radius: 50%; background: #171c20; box-shadow: inset 0 0 1px #606772; }
+.jiutong-phone-home { position: absolute; bottom: 13px; left: 50%; transform: translateX(-50%); height: 3px; width: 28%; border-radius: 3px; background: #17191c7a; z-index: 4; pointer-events: none; }
+.jiutong-showcase-count { grid-column: 2; display: flex; align-items: center; justify-content: center; gap: 12px; font-size: 11px; letter-spacing: .08em; color: #b0b6b8; margin-top: 12px; font-variant-numeric: tabular-nums; }
+.jiutong-showcase-count i { width: 30px; height: 1px; background: #ffffff30; }
+.jiutong-linked-photos { position: relative; min-width: 0; aspect-ratio: 1; }
+.jiutong-photo-set { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 24px); }
+.jiutong-photo-set.is-current { z-index: 2; }
+.jiutong-photo-set.is-previous { z-index: 1; pointer-events: none; animation: jiutong-phone-out 650ms ease both; }
+.jiutong-linked-photo { display: block; overflow: hidden; padding: 0; border: 0; min-width: 0; background: #131619; cursor: zoom-in; aspect-ratio: 1; }
+.jiutong-photo-set.is-current .jiutong-linked-photo { animation: jiutong-photo-in 600ms cubic-bezier(.22,.7,.3,1) both; animation-delay: var(--photo-delay); }
+.jiutong-linked-photo img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 650ms cubic-bezier(.22,.7,.3,1); }
+.jiutong-linked-photo:hover img { transform: scale(1.035); }
+.jiutong-linked-photo:focus-visible { outline: 2px solid #fff; outline-offset: 5px; }
+.jiutong-showcase-viewer { display: none; }
+@keyframes jiutong-phone-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes jiutong-phone-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes jiutong-photo-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 1100px) {
+  .jiutong-showcase { grid-template-columns: minmax(290px, .82fr) minmax(0, 1fr); gap: 36px; }
+  .jiutong-phone-area { grid-template-columns: 44px minmax(0, 245px) 44px; gap: 10px; }
+  .jiutong-phone { border-radius: 34px; }
+  .jiutong-phone-screen { border-radius: 26px; }
+}
+@media (max-width: 700px) {
+  .jiutong-showcase { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-top: 20px; }
+  .jiutong-phone-area { grid-template-columns: 44px minmax(0, 220px) 44px; gap: 12px; }
+  .jiutong-phone { padding: 6px; border-radius: 32px; }
+  .jiutong-phone-screen { border-radius: 25px; }
+  .jiutong-phone-notch { top: 6px; height: 16px; }
+  .jiutong-showcase-count { margin-top: 2px; }
+  .jiutong-photo-set { gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .jiutong-phone-page, .jiutong-photo-set, .jiutong-photo-set.is-current .jiutong-linked-photo { animation: none; }
+  .jiutong-linked-photo img { transition: none; }
+  .jiutong-linked-photo:hover img { transform: none; }
+}

@@ -1,0 +1,237 @@
+{
+  "source": "E:\\APP\\xwechat_files\\wxid_dv209636q8g622_9902\\msg\\file\\2026-12\\未标题-1(1).psb",
+  "sourceBytes": 1047565911,
+  "sourceSHA256": "017c9b82cf40e129b041e1f3a2071622cdde6dc02d6f7a5dbc2bfe96fabca9d1",
+  "extraction": "Unique embedded smart-object originals from four Jiutong artboards. Original PSB unchanged. Full pages preserved without slicing.",
+  "pages": [
+    {
+      "id": "jiutong-detail-01",
+      "image": "/images/jiutong-details/detail-01.webp",
+      "fullImage": "/images/jiutong-details/detail-01-full.jpg",
+      "width": 2000,
+      "height": 28460,
+      "source": "E:\\APP\\xwechat_files\\wxid_dv209636q8g622_9902\\msg\\file\\2026-12\\未标题-1(1).psb",
+      "artboard": "画板 15",
+      "layer": "详情页",
+      "embeddedFilename": "详情页.jpg",
+      "embeddedSHA256": "74b41232b4c57a603e5fe34b338abd0ef68600c964fcf08d40d41625d0397e33",
+      "occurrences": [
+        {
+          "artboard": "画板 15",
+          "layer": "详情页",
+          "path": "/13/3"
+        },
+        {
+          "artboard": "画板 15",
+          "layer": "详情页 拷贝",
+          "path": "/13/14"
+        },
+        {
+          "artboard": "画板 15",
+          "layer": "详情页 拷贝 2",
+          "path": "/13/16"
+        },
+        {
+          "artboard": "画板 15",
+          "layer": "详情页 拷贝 3",
+          "path": "/13/18"
+        }
+      ],
+      "fullSize": [
+        1100,
+        15653
+      ],
+      "previewSize": [
+        520,
+        7400
+      ]
+    },
+    {
+      "id": "jiutong-detail-02",
+      "image": "/images/jiutong-details/detail-02.webp",
+      "fullImage": "/images/jiutong-details/detail-02-full.jpg",
+      "width": 2000,
+      "height": 42984,
+      "source": "E:\\APP\\xwechat_files\\wxid_dv209636q8g622_9902\\msg\\file\\2026-12\\未标题-1(1).psb",
+      "artboard": "画板 15 拷贝",
+      "layer": "详情页",
+      "embeddedFilename": "详情页.jpg",
+      "embeddedSHA256": "50bb02dd79ee39dd62ed86f097b7e7c0797802353b47e2d4542a40cc0dadfc1f",
+      "occurrences": [
+        {
+          "artboard": "画板 15 拷贝",
+          "layer": "详情页",
+          "path": "/14/3"
+        },
+        {
+          "artboard": "画板 15 拷贝",
+          "layer": "详情页",
+          "path": "/14/14"
+        },
+        {
+          "artboard": "画板 15 拷贝",
+          "layer": "详情页",
+          "path": "/14/16"
+        },
+        {
+          "artboard": "画板 15 拷贝",
+          "layer": "详情页",
+          "path": "/14/18"
+        }
+      ],
+      "fullSize": [
+        1100,
+        23641
+      ],
+      "previewSize": [
+        520,
+        11176
+      ]
+    },
+    {
+      "id": "jiutong-detail-03",
+      "image": "/images/jiutong-details/detail-03.webp",
+      "fullImage": "/images/jiutong-details/detail-03-full.jpg",
+      "width": 2000,
+      "height": 37866,
+      "source": "E:\\APP\\xwechat_files\\wxid_dv209636q8g622_9902\\msg\\file\\2026-12\\未标题-1(1).psb",
+      "artboard": "画板 15 拷贝 2",
+      "layer": "未标题-1",
+      "embeddedFilename": "未标题-1.jpg",
+      "embeddedSHA256": "f06699f11a6cfa298ce38b579b0317c95c9c335faef1567ed80e9fa68ed5337e",
+      "occurrences": [
+        {
+          "artboard": "画板 15 拷贝 2",
+          "layer": "未标题-1",
+          "path": "/15/3"
+        },
+        {
+          "artboard": "画板 15 拷贝 2",
+          "layer": "未标题-1",
+          "path": "/15/14"
+        },
+        {
+          "artboard": "画板 15 拷贝 2",
+          "layer": "未标题-1",
+          "path": "/15/16"
+        }
+      ],
+      "fullSize": [
+        1100,
+        20826
+      ],
+      "previewSize": [
+        520,
+        9845
+      ]
+    },
+    {
+      "id": "jiutong-detail-04",
+      "image": "/images/jiutong-details/detail-04.webp",
+      "fullImage": "/images/jiutong-details/detail-04-full.jpg",
+      "width": 2000,
+      "height": 32651,
+      "source": "E:\\APP\\xwechat_files\\wxid_dv209636q8g622_9902\\msg\\file\\2026-12\\未标题-1(1).psb",
+      "artboard": "画板 15 拷贝 3",
+      "layer": "未标题-1",
+      "embeddedFilename": "未标题-1.jpg",
+      "embeddedSHA256": "a2b9253019a1cd5f34a2e6da8e4adeda8f02832ed69dc7995a4795528fafb246",
+      "occurrences": [
+        {
+          "artboard": "画板 15 拷贝 3",
+          "layer": "未标题-1",
+          "path": "/16/25"
+        }
+      ],
+      "fullSize": [
+        1100,
+        17958
+      ],
+      "previewSize": [
+        520,
+        8489
+      ]
+    },
+    {
+      "id": "jiutong-detail-05",
+      "image": "/images/jiutong-details/detail-05.webp",
+      "fullImage": "/images/jiutong-details/detail-05-full.jpg",
+      "width": 2000,
+      "height": 31971,
+      "source": "E:\\APP\\xwechat_files\\wxid_dv209636q8g622_9902\\msg\\file\\2026-12\\未标题-1(1).psb",
+      "artboard": "画板 15 拷贝 3",
+      "layer": "详情页",
+      "embeddedFilename": "详情页.jpg",
+      "embeddedSHA256": "a424eaae752aed25a67198cad9b276f96e3e475c63682a260263adbde3f125ec",
+      "occurrences": [
+        {
+          "artboard": "画板 15 拷贝 3",
+          "layer": "详情页",
+          "path": "/16/27"
+        }
+      ],
+      "fullSize": [
+        1100,
+        17584
+      ],
+      "previewSize": [
+        520,
+        8312
+      ]
+    },
+    {
+      "id": "jiutong-detail-06",
+      "image": "/images/jiutong-details/detail-06.webp",
+      "fullImage": "/images/jiutong-details/detail-06-full.jpg",
+      "width": 2000,
+      "height": 40101,
+      "source": "E:\\APP\\xwechat_files\\wxid_dv209636q8g622_9902\\msg\\file\\2026-12\\未标题-1(1).psb",
+      "artboard": "画板 15 拷贝 3",
+      "layer": "1",
+      "embeddedFilename": "1.jpg",
+      "embeddedSHA256": "7483d194bdb8f052beb6278f4f055772305d6a826f98f032904d105cd5939764",
+      "occurrences": [
+        {
+          "artboard": "画板 15 拷贝 3",
+          "layer": "1",
+          "path": "/16/29"
+        }
+      ],
+      "fullSize": [
+        1100,
+        22056
+      ],
+      "previewSize": [
+        520,
+        10426
+      ]
+    },
+    {
+      "id": "jiutong-detail-07",
+      "image": "/images/jiutong-details/detail-07.webp",
+      "fullImage": "/images/jiutong-details/detail-07-full.jpg",
+      "width": 2000,
+      "height": 34169,
+      "source": "E:\\APP\\xwechat_files\\wxid_dv209636q8g622_9902\\msg\\file\\2026-12\\未标题-1(1).psb",
+      "artboard": "画板 15 拷贝 3",
+      "layer": "详情页",
+      "embeddedFilename": "详情页.jpg",
+      "embeddedSHA256": "357d91dd5fcca515fa0d0c5cdee037d5498a5d39c6ea97bb323b85915d5a15c4",
+      "occurrences": [
+        {
+          "artboard": "画板 15 拷贝 3",
+          "layer": "详情页",
+          "path": "/16/31"
+        }
+      ],
+      "fullSize": [
+        1100,
+        18793
+      ],
+      "previewSize": [
+        520,
+        8884
+      ]
+    }
+  ]
+}

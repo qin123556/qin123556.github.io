@@ -1,0 +1,44 @@
+{
+  "source": "E:\\APP\\xwechat_files\\wxid_dv209636q8g622_9902\\msg\\file\\2026-12\\未标题-1(1).psb",
+  "extraction": "Two arrow-indicated main renders from embedded original PNG smart objects. Process text and surrounding layout excluded; original PSB unchanged.",
+  "images": [
+    {
+      "id": "racing-913",
+      "title": "9.13 赛车场景",
+      "alt": "9.13 赛车场景",
+      "src": "/images/racing-visuals/racing-913.webp",
+      "fullSrc": "/images/racing-visuals/racing-913-original.png",
+      "width": 1920,
+      "height": 1080,
+      "artboard": "画板 3 拷贝",
+      "smartObject": "画板 7.png",
+      "embeddedSHA256": "0b87120befdc72db51c0301dda75973cce08253911b7c6574da4a265f2519f94",
+      "cropInSmartObject": [
+        0,
+        277,
+        1920,
+        1357
+      ],
+      "originalPNG_SHA256": "16cce2291dcdcb9bf6b9922d0272b5a42d7bd181b728004620132fb93cbff2d4"
+    },
+    {
+      "id": "racing-driver",
+      "title": "赛车与车手近景",
+      "alt": "赛车与车手近景",
+      "src": "/images/racing-visuals/racing-driver.webp",
+      "fullSrc": "/images/racing-visuals/racing-driver-original.png",
+      "width": 1920,
+      "height": 1077,
+      "artboard": "画板 4",
+      "smartObject": "画板 13.png",
+      "embeddedSHA256": "b1338c9675551c8a78c33f2d51f2791f79b72fec39f9dd1145d8b8e95e768dc4",
+      "cropInSmartObject": [
+        0,
+        0,
+        1920,
+        1077
+      ],
+      "originalPNG_SHA256": "f6d272ffb6ae69e454310470724fda84488fc2dcf2d9e3147f5e71de932b450c"
+    }
+  ]
+}

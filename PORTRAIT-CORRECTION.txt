@@ -1,0 +1,19 @@
+Current portrait correction
+
+The website now renders public/images/about-portrait-original.jpg, which is a byte-for-byte copy of the user-provided photograph.
+No generated portrait RGB, facial reshaping, face reconstruction, skin smoothing, or geometric warping is used.
+Black and white, brightness, contrast, and directional shadow are applied by CSS only.
+The background is removed with a separate foreground matte; top, side, and bottom alpha gradients soften the edges.
+All personal introduction accents are white or neutral gray.
+
+Mode: built-in image_gen, used ONLY to generate a foreground background-removal matte.
+Matte: public/images/about-portrait-matte-v2.png
+Original photo: public/images/about-portrait-original.jpg
+Original-byte verification and CSS parameters: portrait-source-verification.json
+Earlier generated portrait v1 is superseded and no longer referenced by the page.
+
+Final matte prompt:
+Use case: background-extraction.
+Create ONLY a foreground alpha matte from the supplied photograph, not a new portrait. Output a solid pure-white opaque silhouette of the exact existing person, including their entire hair, head, face, flower-shaped sunglasses on the head (including opaque lenses), hands, arms, and white polo shirt, on a genuinely transparent background. Every pixel inside the person's silhouette must be solid white and opaque, with no facial details, no shading, no texture, no colors and no outlines; the only variable should be alpha at the fine hair and outer body boundary.
+This matte will be applied to the original photograph, whose RGB pixels will remain unchanged. Exact alignment is critical: keep the same 3:2 landscape canvas as the input, ideally 1920x1280, and preserve exactly the input subject's position, scale, pose, silhouette, cropping, head shape, hand positions, glasses, and visible body. Do not zoom in, center differently, change crop, redraw facial geometry, slim the body, or invent hair/limbs. The arms and shirt continue to the original bottom and side canvas edges, so the opaque silhouette must meet those edges exactly as in the source. Remove only the dark cloth backdrop outside the subject, including any background gaps between the hands and hair where applicable.
+No text, no watermark, no checkerboard painted into the image. True transparent alpha outside the white subject silhouette.

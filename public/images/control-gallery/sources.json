@@ -1,0 +1,142 @@
+{
+  "source": "E:\\APP\\xwechat_files\\wxid_dv209636q8g622_9902\\msg\\file\\2026-12\\未标题-1(1).psb",
+  "artboard": "画板 5 拷贝 5",
+  "artboardBBox": [
+    18475,
+    4129,
+    20395,
+    8863
+  ],
+  "layer": "画板 10",
+  "layerBBox": [
+    15347,
+    4129,
+    20395,
+    8863
+  ],
+  "cropInLayer": [
+    3128,
+    0,
+    5048,
+    4734
+  ],
+  "size": [
+    1920,
+    4734
+  ],
+  "extraction": "Seven unretouched image regions in the original flattened CONTROL artboard. Text and layout margins omitted. Original PNG crops preserve source pixels; PSB unchanged.",
+  "images": [
+    {
+      "id": "control-rooftop",
+      "title": "楼顶",
+      "alt": "《CONTROL》场景视觉：楼顶",
+      "src": "/images/control-gallery/rooftop.webp",
+      "fullSrc": "/images/control-gallery/rooftop-original.png",
+      "width": 1920,
+      "height": 795,
+      "cropInArtboard": [
+        0,
+        0,
+        1920,
+        795
+      ],
+      "nativePNG_SHA256": "19d857a1cc98727636d166f43a2ee5a64752460fb8d2c3c41ee5c7af958a8e68"
+    },
+    {
+      "id": "control-shaft",
+      "title": "竖井",
+      "alt": "《CONTROL》场景视觉：竖井",
+      "src": "/images/control-gallery/shaft.webp",
+      "fullSrc": "/images/control-gallery/shaft-original.png",
+      "width": 1920,
+      "height": 803,
+      "cropInArtboard": [
+        0,
+        1031,
+        1920,
+        1834
+      ],
+      "nativePNG_SHA256": "269977e090f93a8aa3cc8a53ff94eb6215e37daa37eb37c85d9d1dd4cd8988c5"
+    },
+    {
+      "id": "control-elevator",
+      "title": "电梯间",
+      "alt": "《CONTROL》场景视觉：电梯间",
+      "src": "/images/control-gallery/elevator.webp",
+      "fullSrc": "/images/control-gallery/elevator-original.png",
+      "width": 1560,
+      "height": 652,
+      "cropInArtboard": [
+        30,
+        2017,
+        1590,
+        2669
+      ],
+      "nativePNG_SHA256": "238ddaa216606febea11bd049b35894704809e75cbdaf9633b6447ffe24ac6a7"
+    },
+    {
+      "id": "control-floor",
+      "title": "楼层指示",
+      "alt": "《CONTROL》场景视觉：楼层指示",
+      "src": "/images/control-gallery/floor.webp",
+      "fullSrc": "/images/control-gallery/floor-original.png",
+      "width": 1026,
+      "height": 429,
+      "cropInArtboard": [
+        34,
+        2747,
+        1060,
+        3176
+      ],
+      "nativePNG_SHA256": "55daa312240b7c1cde39d98c08b489f0b7b00d9ec05b5d51cf504ebeed8a9a3b"
+    },
+    {
+      "id": "control-office",
+      "title": "办公区",
+      "alt": "《CONTROL》场景视觉：办公区",
+      "src": "/images/control-gallery/office.webp",
+      "fullSrc": "/images/control-gallery/office-original.png",
+      "width": 1918,
+      "height": 803,
+      "cropInArtboard": [
+        0,
+        3230,
+        1918,
+        4033
+      ],
+      "nativePNG_SHA256": "8dfdbefb5d4d1fe3f3e39cf48bd5776aca9206c82154e8b8a2430d09d498a324"
+    },
+    {
+      "id": "control-exterior",
+      "title": "建筑外墙",
+      "alt": "《CONTROL》场景视觉：建筑外墙",
+      "src": "/images/control-gallery/exterior.webp",
+      "fullSrc": "/images/control-gallery/exterior-original.png",
+      "width": 946,
+      "height": 396,
+      "cropInArtboard": [
+        0,
+        4077,
+        946,
+        4473
+      ],
+      "nativePNG_SHA256": "23ca8002f82ac25dafe50fc632663500678c60c8696196d7eec8c9649b05d52c"
+    },
+    {
+      "id": "control-street",
+      "title": "雨夜街景",
+      "alt": "《CONTROL》场景视觉：雨夜街景",
+      "src": "/images/control-gallery/street.webp",
+      "fullSrc": "/images/control-gallery/street-original.png",
+      "width": 952,
+      "height": 399,
+      "cropInArtboard": [
+        968,
+        4074,
+        1920,
+        4473
+      ],
+      "nativePNG_SHA256": "d31be765cc1f877395fc651fa548a30790546afef18c9c11b63f38d7bd04cb4e"
+    }
+  ]
+}

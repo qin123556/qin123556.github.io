@@ -1,0 +1,63 @@
+.personal-intro {
+  display: grid;
+  place-items: center;
+  min-height: clamp(490px, 66svh, 680px);
+  padding-block: 76px 88px;
+  container-type: inline-size;
+  isolation: isolate;
+}
+.personal-intro-composition { width: min(100%, 1120px); }
+.personal-intro-collage { position: relative; width: 100%; height: clamp(200px, 29cqw, 330px); }
+.personal-intro-card {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: clamp(146px, 25cqw, 278px);
+  aspect-ratio: 1;
+  transform: translate(calc(-50% + var(--card-x)), var(--card-y)) rotate(var(--card-angle));
+}
+.personal-intro-card-reveal { width: 100%; height: 100%; transform-origin: 50% 65%; }
+.personal-intro-tilt .tilted-card__body { box-shadow: 0 16px 38px #0005; }
+/* Keep the hit area still while the photo surface tilts inside it. */
+.personal-intro-tilt > .tilted-card__body, .personal-intro-tilt > .tilted-card__shadow { pointer-events: none; }
+.personal-intro-tilt .tilted-card__rim { display: none; }
+.personal-intro-card img { display: block; width: 100%; height: 100%; object-fit: contain; user-select: none; }
+.personal-intro-card--rooftop { --card-x: -48%; --card-y: -20px; --card-angle: -15deg; z-index: 1; }
+.personal-intro-card--metal { --card-x: 38%; --card-y: -36px; --card-angle: 12deg; z-index: 2; }
+.personal-intro-card--office { --card-x: 5%; --card-y: -54px; --card-angle: 4deg; z-index: 3; }
+.personal-intro-card--racing { --card-x: -13%; --card-y: 0px; --card-angle: -6deg; z-index: 4; }
+.personal-intro-title {
+  position: relative;
+  z-index: 5;
+  margin: -.3em 0 0;
+  font-size: clamp(28px, 9.2cqw, 118px);
+  text-align: center;
+  line-height: 1;
+}
+.personal-intro-english {
+  display: block;
+  font-family: var(--display-font);
+  font-weight: 900;
+  letter-spacing: -.055em;
+  white-space: nowrap;
+  color: #e31316;
+}
+.personal-intro-chinese {
+  display: block;
+  margin-top: 15px;
+  padding-left: 1.1em;
+  font-size: clamp(19px, 3.2cqw, 36px);
+  font-weight: 700;
+  letter-spacing: 1.1em;
+  line-height: 1.4;
+  color: #f1f2ee;
+}
+@media (max-width: 650px) {
+  .personal-intro { min-height: 380px; padding-block: 68px 70px; }
+  .personal-intro-collage { height: 195px; }
+  .personal-intro-card { width: 43cqw; }
+  .personal-intro-card--rooftop { --card-x: -43%; --card-y: -15px; }
+  .personal-intro-card--metal { --card-x: 36%; --card-y: -22px; }
+  .personal-intro-card--office { --card-y: -33px; }
+  .personal-intro-chinese { margin-top: 12px; letter-spacing: .8em; padding-left: .8em; }
+}

@@ -1,0 +1,576 @@
+{
+  "source": "E:\\APP\\xwechat_files\\wxid_dv209636q8g622_9902\\msg\\file\\2026-12\\未标题-1(1).psb",
+  "sourceBytes": 1047565911,
+  "extraction": "Original raster layers and editable text from F1 artboards 5 copy and 5 copy 2. PSB unchanged.",
+  "records": [
+    {
+      "path": "/7/0",
+      "artboard": "画板 5 拷贝",
+      "name": "颜色填充 3",
+      "kind": "solidcolorfill",
+      "bbox": [
+        0,
+        0,
+        32619,
+        9304
+      ]
+    },
+    {
+      "path": "/7/1",
+      "artboard": "画板 5 拷贝",
+      "name": "图层 61",
+      "kind": "pixel",
+      "bbox": [
+        15119,
+        6770,
+        16083,
+        7172
+      ],
+      "image": "/images/personal-process/f1-7-01.webp",
+      "size": [
+        964,
+        402
+      ]
+    },
+    {
+      "path": "/7/2",
+      "artboard": "画板 5 拷贝",
+      "name": "图层 60",
+      "kind": "pixel",
+      "bbox": [
+        15121,
+        6771,
+        16083,
+        7173
+      ],
+      "image": "/images/personal-process/f1-7-02.webp",
+      "size": [
+        962,
+        402
+      ]
+    },
+    {
+      "path": "/7/3",
+      "artboard": "画板 5 拷贝",
+      "name": "图层 34",
+      "kind": "pixel",
+      "bbox": [
+        14224,
+        5754,
+        14711,
+        6171
+      ],
+      "image": "/images/personal-process/f1-7-03.webp",
+      "size": [
+        487,
+        417
+      ]
+    },
+    {
+      "path": "/7/4",
+      "artboard": "画板 5 拷贝",
+      "name": "毕设主题Topic 以2024F1大奖赛上海站为题创作的宣传短片，目的以上海特色景观宣传赛事。",
+      "kind": "type",
+      "bbox": [
+        14220,
+        5072,
+        15051,
+        5146
+      ],
+      "text": "毕设主题Topic\r以2024F1大奖赛上海站为题创作的宣传短片，目的以上海特色景观宣传赛事。"
+    },
+    {
+      "path": "/7/5",
+      "artboard": "画板 5 拷贝",
+      "name": "1、MOOD制作 在构思大概剧本后在网络上寻找视频素材，在PR中剪辑配乐，将整个影片以视频素材拼接的 方式呈现，以更直观的方式",
+      "kind": "type",
+      "bbox": [
+        14907,
+        5403,
+        15896,
+        5526
+      ],
+      "text": "1、MOOD制作\r在构思大概剧本后在网络上寻找视频素材，在PR中剪辑配乐，将整个影片以视频素材拼接的\r方式呈现，以更直观的方式审视动画剧本。"
+    },
+    {
+      "path": "/7/6",
+      "artboard": "画板 5 拷贝",
+      "name": "2、搭建简易场景 MOOD制作完成后便可对动画场景进行简单的搭建，将MOOD的片段更换为白模动画，使影片 更贴合自己的想法。此",
+      "kind": "type",
+      "bbox": [
+        14906,
+        5901,
+        15940,
+        6074
+      ],
+      "text": "2、搭建简易场景\rMOOD制作完成后便可对动画场景进行简单的搭建，将MOOD的片段更换为白模动画，使影片\r更贴合自己的想法。此流程中可大致完成短片的动画部分，在此流程完成且确保无误后，后续流\r程便只需完成场景的细化等操作。"
+    },
+    {
+      "path": "/7/7",
+      "artboard": "画板 5 拷贝",
+      "name": "3、完整场景制作 对白模动画进行细节的完善与材质制作。",
+      "kind": "type",
+      "bbox": [
+        14906,
+        6332,
+        15334,
+        6405
+      ],
+      "text": "3、完整场景制作\r对白模动画进行细节的完善与材质制作。"
+    },
+    {
+      "path": "/7/8",
+      "artboard": "画板 5 拷贝",
+      "name": "图层 35",
+      "kind": "pixel",
+      "bbox": [
+        14224,
+        6211,
+        14711,
+        6626
+      ],
+      "image": "/images/personal-process/f1-7-08.webp",
+      "size": [
+        487,
+        415
+      ]
+    },
+    {
+      "path": "/7/9",
+      "artboard": "画板 5 拷贝",
+      "name": "制作流程 ",
+      "kind": "type",
+      "bbox": [
+        14219,
+        5241,
+        14365,
+        5276
+      ],
+      "text": "制作流程\r"
+    },
+    {
+      "path": "/7/10",
+      "artboard": "画板 5 拷贝",
+      "name": "图层 33",
+      "kind": "pixel",
+      "bbox": [
+        14220,
+        5319,
+        14714,
+        5740
+      ],
+      "image": "/images/personal-process/f1-7-10.webp",
+      "size": [
+        494,
+        421
+      ]
+    },
+    {
+      "path": "/7/11",
+      "artboard": "画板 5 拷贝",
+      "name": "图层 30",
+      "kind": "pixel",
+      "bbox": [
+        14163,
+        4131,
+        16083,
+        4935
+      ],
+      "image": "/images/personal-process/f1-7-11.webp",
+      "size": [
+        1920,
+        804
+      ]
+    },
+    {
+      "path": "/7/12",
+      "artboard": "画板 5 拷贝",
+      "name": "图层 32",
+      "kind": "pixel",
+      "bbox": [
+        14158,
+        6771,
+        15121,
+        7172
+      ],
+      "image": "/images/personal-process/f1-7-12.webp",
+      "size": [
+        963,
+        401
+      ]
+    },
+    {
+      "path": "/7/13",
+      "artboard": "画板 5 拷贝",
+      "name": "制作时间Time 两个月左右",
+      "kind": "type",
+      "bbox": [
+        15694,
+        5076,
+        15895,
+        5149
+      ],
+      "text": "制作时间Time\r两个月左右"
+    },
+    {
+      "path": "/8/0",
+      "artboard": "画板 5 拷贝 2",
+      "name": "颜色填充 4",
+      "kind": "solidcolorfill",
+      "bbox": [
+        0,
+        0,
+        32619,
+        9304
+      ]
+    },
+    {
+      "path": "/8/1",
+      "artboard": "画板 5 拷贝 2",
+      "name": "颜色填充 4 拷贝",
+      "kind": "solidcolorfill",
+      "bbox": [
+        0,
+        0,
+        32619,
+        9304
+      ]
+    },
+    {
+      "path": "/8/2",
+      "artboard": "画板 5 拷贝 2",
+      "name": "矩形 6",
+      "kind": "shape",
+      "bbox": [
+        16240,
+        5752,
+        18165,
+        7172
+      ]
+    },
+    {
+      "path": "/8/3",
+      "artboard": "画板 5 拷贝 2",
+      "name": "图层 37",
+      "kind": "pixel",
+      "bbox": [
+        16340,
+        4193,
+        16879,
+        4416
+      ],
+      "image": "/images/personal-process/f1-8-03.webp",
+      "size": [
+        539,
+        223
+      ]
+    },
+    {
+      "path": "/8/4",
+      "artboard": "画板 5 拷贝 2",
+      "name": "图层 36",
+      "kind": "pixel",
+      "bbox": [
+        17525,
+        4193,
+        18064,
+        4417
+      ],
+      "image": "/images/personal-process/f1-8-04.webp",
+      "size": [
+        539,
+        224
+      ]
+    },
+    {
+      "path": "/8/5",
+      "artboard": "画板 5 拷贝 2",
+      "name": "直出图",
+      "kind": "type",
+      "bbox": [
+        16540,
+        4436,
+        16611,
+        4460
+      ],
+      "text": "直出图"
+    },
+    {
+      "path": "/8/6",
+      "artboard": "画板 5 拷贝 2",
+      "name": "后期最终效果",
+      "kind": "type",
+      "bbox": [
+        17733,
+        4436,
+        17880,
+        4460
+      ],
+      "text": "后期最终效果"
+    },
+    {
+      "path": "/8/7",
+      "artboard": "画板 5 拷贝 2",
+      "name": "信息通道",
+      "kind": "type",
+      "bbox": [
+        17160,
+        4436,
+        17257,
+        4460
+      ],
+      "text": "信息通道"
+    },
+    {
+      "path": "/8/8",
+      "artboard": "画板 5 拷贝 2",
+      "name": "图层 38",
+      "kind": "pixel",
+      "bbox": [
+        16938,
+        4186,
+        17478,
+        4409
+      ],
+      "image": "/images/personal-process/f1-8-08.webp",
+      "size": [
+        540,
+        223
+      ]
+    },
+    {
+      "path": "/8/9",
+      "artboard": "画板 5 拷贝 2",
+      "name": "图层 39",
+      "kind": "pixel",
+      "bbox": [
+        16242,
+        5396,
+        16882,
+        5663
+      ],
+      "image": "/images/personal-process/f1-8-09.webp",
+      "size": [
+        640,
+        267
+      ]
+    },
+    {
+      "path": "/8/10",
+      "artboard": "画板 5 拷贝 2",
+      "name": "图层 41",
+      "kind": "pixel",
+      "bbox": [
+        16880,
+        5396,
+        17521,
+        5663
+      ],
+      "image": "/images/personal-process/f1-8-10.webp",
+      "size": [
+        641,
+        267
+      ]
+    },
+    {
+      "path": "/8/11",
+      "artboard": "画板 5 拷贝 2",
+      "name": "图层 42",
+      "kind": "pixel",
+      "bbox": [
+        17521,
+        5396,
+        18162,
+        5663
+      ],
+      "image": "/images/personal-process/f1-8-11.webp",
+      "size": [
+        641,
+        267
+      ]
+    },
+    {
+      "path": "/8/12",
+      "artboard": "画板 5 拷贝 2",
+      "name": "图层 43",
+      "kind": "pixel",
+      "bbox": [
+        17199,
+        5937,
+        18161,
+        6453
+      ],
+      "image": "/images/personal-process/f1-8-12.webp",
+      "size": [
+        962,
+        516
+      ]
+    },
+    {
+      "path": "/8/13",
+      "artboard": "画板 5 拷贝 2",
+      "name": "图层 44",
+      "kind": "pixel",
+      "bbox": [
+        16237,
+        5937,
+        17199,
+        6461
+      ],
+      "image": "/images/personal-process/f1-8-13.webp",
+      "size": [
+        962,
+        524
+      ]
+    },
+    {
+      "path": "/8/14",
+      "artboard": "画板 5 拷贝 2",
+      "name": "布料模拟与纹理绘制 Fabric simulation and texture",
+      "kind": "type",
+      "bbox": [
+        16280,
+        5782,
+        16941,
+        5918
+      ],
+      "text": "布料模拟与纹理绘制\rFabric simulation and texture"
+    },
+    {
+      "path": "/8/15",
+      "artboard": "画板 5 拷贝 2",
+      "name": "烟雾模拟Smoke simulation",
+      "kind": "type",
+      "bbox": [
+        17492,
+        6595,
+        18007,
+        6647
+      ],
+      "text": "烟雾模拟Smoke simulation"
+    },
+    {
+      "path": "/8/16",
+      "artboard": "画板 5 拷贝 2",
+      "name": "Anima ",
+      "kind": "type",
+      "bbox": [
+        17677,
+        8231,
+        17853,
+        8902
+      ],
+      "text": "Anima "
+    },
+    {
+      "path": "/8/17",
+      "artboard": "画板 5 拷贝 2",
+      "name": "行人制作",
+      "kind": "type",
+      "bbox": [
+        17866,
+        8715,
+        17912,
+        8904
+      ],
+      "text": "行人制作"
+    },
+    {
+      "path": "/8/18",
+      "artboard": "画板 5 拷贝 2",
+      "name": "图层 45",
+      "kind": "pixel",
+      "bbox": [
+        17475,
+        6688,
+        18158,
+        7073
+      ],
+      "image": "/images/personal-process/f1-8-18.webp",
+      "size": [
+        683,
+        385
+      ]
+    },
+    {
+      "path": "/8/19",
+      "artboard": "画板 5 拷贝 2",
+      "name": "图层 46",
+      "kind": "pixel",
+      "bbox": [
+        16242,
+        6565,
+        17475,
+        7073
+      ],
+      "image": "/images/personal-process/f1-8-19.webp",
+      "size": [
+        1233,
+        508
+      ]
+    },
+    {
+      "path": "/8/20",
+      "artboard": "画板 5 拷贝 2",
+      "name": "图层 47",
+      "kind": "pixel",
+      "bbox": [
+        16242,
+        7300,
+        18162,
+        8101
+      ],
+      "image": "/images/personal-process/f1-8-20.webp",
+      "size": [
+        1920,
+        801
+      ]
+    },
+    {
+      "path": "/8/21",
+      "artboard": "画板 5 拷贝 2",
+      "name": "MyScene1.ani 画框",
+      "kind": "group",
+      "bbox": [
+        16216,
+        7943,
+        17778,
+        8995
+      ],
+      "image": "/images/personal-process/f1-8-21.webp",
+      "size": [
+        1562,
+        1052
+      ]
+    },
+    {
+      "path": "/8/22",
+      "artboard": "画板 5 拷贝 2",
+      "name": "三角形 1",
+      "kind": "shape",
+      "bbox": [
+        16900,
+        8123,
+        16961,
+        8201
+      ]
+    },
+    {
+      "path": "/8/23",
+      "artboard": "画板 5 拷贝 2",
+      "name": "图层 59",
+      "kind": "pixel",
+      "bbox": [
+        16242,
+        4527,
+        18164,
+        5328
+      ],
+      "image": "/images/personal-process/f1-8-23.webp",
+      "size": [
+        1922,
+        801
+      ]
+    }
+  ]
+}

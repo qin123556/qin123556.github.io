@@ -1,0 +1,31 @@
+{
+  "library": "Simple Icons",
+  "version": "11.15.0",
+  "website": "https://simpleicons.org/",
+  "assets": [
+    {
+      "file": "cinema4d.svg",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/cinema4d.svg"
+    },
+    {
+      "file": "octanerender.svg",
+      "source": "https://unpkg.com/simple-icons@11.15.0/icons/octanerender.svg"
+    },
+    {
+      "file": "adobeaftereffects.svg",
+      "source": "https://unpkg.com/simple-icons@11.15.0/icons/adobeaftereffects.svg"
+    },
+    {
+      "file": "adobepremierepro.svg",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/adobepremierepro.svg"
+    },
+    {
+      "file": "adobephotoshop.svg",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/adobephotoshop.svg"
+    },
+    {
+      "file": "openai.svg",
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/openai.svg"
+    }
+  ]
+}
