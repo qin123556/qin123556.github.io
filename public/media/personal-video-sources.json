@@ -12,8 +12,20 @@
   "poster": "/images/personal-intro/racing.png",
   "posterSource": "User-provided racing artwork. Original video begins with a black frame.",
   "secondFilm": {
-    "video": null,
-    "poster": "/images/personal-intro/rooftop.png",
-    "status": "Awaiting source; poster-only preview with same card and flip-expand interaction."
+    "title": "鑫马桥架宣传视频",
+    "source": "E:/Users/pengfei.he/Desktop/57027b47c3dd5c1e865aac89fb62c2d5.mp4",
+    "sourceBytes": 16230555,
+    "sourceSHA256": "1b52da8878759d3b6054e5cde0aa246ceb37e358e3196271d081de39b1fb323f",
+    "video": "/media/xinma-cable-tray.mp4",
+    "width": 1280,
+    "height": 720,
+    "duration": 80.917,
+    "frameRate": 24,
+    "audio": "AAC stereo 48000 Hz",
+    "processing": "Complete original MP4 copied unchanged. Original frame rate, aspect ratio, sound and duration preserved.",
+    "poster": "/images/xinma-film-poster.webp",
+    "posterTimestamp": 12,
+    "posterSource": "Frame extracted from the supplied film at 12 seconds.",
+    "status": "Published as the second personal film in a video-only window."
   }
 }

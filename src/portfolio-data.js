@@ -32,8 +32,8 @@ export const jissbonFilms = [
 export const personalFilms = [
   { id: 'personal-racing-film', title: 'F1 上海站', subtitle: '2024 / 毕业创作', durationLabel: '00:58', width: 480, height: 200,
     video: '/media/personal-racing-film.mp4', poster: '/images/personal-process/f1-7-11.webp', process: racingProcess },
-  { id: 'personal-second-film', title: '第二支影片', width: 480, height: 200,
-    video: null, poster: '/images/control.webp', subtitle: '场景概念创作', pending: true, process: null },
+  { id: 'personal-second-film', title: '鑫马桥架宣传视频', durationLabel: '01:21', width: 1280, height: 720,
+    video: '/media/xinma-cable-tray.mp4', poster: '/images/xinma-film-poster.webp', subtitle: '01:21', process: null },
 ];
 
 export const workCollections = [
@@ -83,13 +83,13 @@ export const personalCollections = [
         note: '毕业创作，制作时间约两个月。已接入用户提供的完整原片。',
       },
       {
-        id: 'control-motion', title: '秩序之外', english: 'A WORLD UNDER CONTROL', image: 'control',
-        category: '个人视频', subtitle: '《控制》 / 场景概念创作',
-        description: '对游戏《控制》概念场景的个人二次创作。以暗冷氛围、建筑秩序与超现实空间建立视觉情绪，探索镜头之间的叙事关系。',
-        role: '个人场景创作 / 氛围灯光 / 后期合成', tools,
-        video: null, videoIsPreview: false, videoLabel: '第二支影片待补充',
-        gallery: ['control', 'control-elevator', 'control-office', 'case-16'],
-        note: '个人场景练习，非游戏官方项目。视频待补充。',
+        id: 'control-motion', title: '鑫马桥架宣传视频', english: 'XINMA CABLE TRAY', image: 'xinma-film-poster',
+        category: '个人视频', subtitle: '01:21',
+        description: '鑫马桥架宣传视频，完整时长约 1 分 21 秒。',
+        role: '宣传视频', tools: [],
+        video: '/media/xinma-cable-tray.mp4', videoIsPreview: false, videoLabel: '鑫马桥架宣传视频完整影片',
+        gallery: ['xinma-film-poster'],
+        note: '用户提供的完整影片。',
       },
     ],
   },
